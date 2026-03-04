@@ -1,15 +1,24 @@
 COM2343 - Base de Datos Aplicadas
-TP Final
+# TP Base de Datos Aplicadas
 
-Integrantes:
-- Leonel Cespedes
-- Luciana Franchetti
+Universidad Nacional de La Matanza
 
-Orden de ejecución:
+Proyecto final para la gestión de proveedores, productos y stock de productos agrícolas.
 
-1. 01_DDL
-2. 02_SP
-3. 03_SeedData
-4. 04_Reportes
-5. 05_Seguridad
-6. 06_Pruebas
+## Contenido
+
+- Diseño de base de datos
+- Stored Procedures
+- Importación de datos
+- Reportes analíticos
+- Seguridad y cifrado
+- Casos de prueba
+
+## Estructura del proyecto
+
+01_DDL – Creación de base y tablas  
+02_SP – Stored procedures  
+03_SeedData – Carga inicial de datos  
+04_Reportes – Reportes y consultas  
+05_Seguridad – Cifrado y roles  
+06_Pruebas – Casos de prueba del sistema
